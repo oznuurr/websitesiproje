@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mola Coffee kahve, soğuk içecek ve tatlı menüsü.">
+    <title>Mola Coffee | Menü</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">☕ Mola Coffee</a>
+        </div>
+
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="menu.html" class="active">Menü</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <a href="galeri.html">Galeri</a>
+            <a href="iletisim.html">İletişim</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-heading">
+            <p class="subtitle">LEZZET DOLU BİR MOLA</p>
+            <h1>Menümüz</h1>
+            <p>En sevdiğiniz kahveler ve tatlılar burada.</p>
+        </section>
+
+        <section class="menu-tools">
+
+            <button type="button" id="searchToggle" class="btn">
+                Ürün Ara
+            </button>
+
+            <input
+                type="text"
+                id="menuSearch"
+                placeholder="Kahve veya tatlı ara..."
+                aria-label="Menüde ürün ara"
+            >
+
+            <select id="categorySelect" aria-label="Kategori seç">
+                <option value="all">Tüm Ürünler</option>
+                <option value="hot">Sıcak Kahveler</option>
+                <option value="cold">Soğuk Kahveler</option>
+                <option value="dessert">Tatlılar ve Pastalar</option>
+            </select>
+
+        </section>
+
+        <section class="menu-section">
+
+            <!-- SICAK KAHVELER -->
+
+            <h2>Sıcak Kahveler</h2>
+
+            <div class="menu-products">
+
+                <div class="product-card" data-category="hot">
+                    <img src="images/espresso.jpg" alt="Espresso">
+                    <h3>Espresso</h3>
+                    <p>Yoğun aromalı klasik kahve.</p>
+                    <span>₺190</span>
+                </div>
+
+                <div class="product-card" data-category="hot">
+                    <img src="images/americano.jpg" alt="Americano">
+                    <h3>Americano</h3>
+                    <p>Espresso ve sıcak suyun dengeli buluşması.</p>
+                    <span>₺210</span>
+                </div>
+
+                <div class="product-card" data-category="hot">
+                    <img src="images/latte.jpg" alt="Latte">
+                    <h3>Latte</h3>
+                    <p>Espresso ve sıcak sütün yumuşak uyumu.</p>
+                    <span>₺240</span>
+                </div>
+
+                <div class="product-card" data-category="hot">
+                    <img src="images/cappuccino.jpg" alt="Cappuccino">
+                    <h3>Cappuccino</h3>
+                    <p>Köpüklü ve yumuşak içimli kahve.</p>
+                    <span>₺230</span>
+                </div>
+
+                <div class="product-card" data-category="hot">
+                    <img src="images/mocha.jpg" alt="Mocha">
+                    <h3>Mocha</h3>
+                    <p>Kahve ve çikolatanın lezzetli uyumu.</p>
+                    <span>₺260</span>
+                </div>
+
+            </div>
+
+            <!-- SOĞUK KAHVELER -->
+
+            <h2>Soğuk Kahveler</h2>
+
+            <div class="menu-products">
+
+                <div class="product-card" data-category="cold">
+                    <img src="images/ice-americano.jpg" alt="Ice Americano">
+                    <h3>Ice Americano</h3>
+                    <p>Buzla serinletilmiş Americano.</p>
+                    <span>₺220</span>
+                </div>
+
+                <div class="product-card" data-category="cold">
+                    <img src="images/ice-latte.jpg" alt="Ice Latte">
+                    <h3>Ice Latte</h3>
+                    <p>Soğuk süt ve espresso.</p>
+                    <span>₺250</span>
+                </div>
+
+                <div class="product-card" data-category="cold">
+                    <img src="images/ice-mocha.jpg" alt="Ice Mocha">
+                    <h3>Ice Mocha</h3>
+                    <p>Soğuk kahve ve çikolata lezzeti.</p>
+                    <span>₺280</span>
+                </div>
+
+                <div class="product-card" data-category="cold">
+                    <img src="images/ice-caramel-latte.jpg" alt="Ice Caramel Latte">
+                    <h3>Ice Caramel Latte</h3>
+                    <p>Karamel aromalı soğuk latte.</p>
+                    <span>₺290</span>
+                </div>
+
+            </div>
+
+            <!-- TATLILAR VE PASTALAR -->
+
+            <h2>Tatlılar ve Pastalar</h2>
+
+            <div class="menu-products">
+
+                <div class="product-card" data-category="dessert">
+                    <img src="images/san-sebastian.jpg" alt="San Sebastian Cheesecake">
+                    <h3>San Sebastian Cheesecake</h3>
+                    <p>Kremamsı dokusuyla enfes cheesecake.</p>
+                    <span>₺320</span>
+                </div>
+
+                <div class="product-card" data-category="dessert">
+                    <img src="images/brownie.jpg" alt="Brownie">
+                    <h3>Brownie</h3>
+                    <p>Yoğun çikolatalı tatlı keyfi.</p>
+                    <span>₺260</span>
+                </div>
+
+                <div class="product-card" data-category="dessert">
+                    <img src="images/tiramisu.jpg" alt="Tiramisu">
+                    <h3>Tiramisu</h3>
+                    <p>Kahve aromalı İtalyan tatlısı.</p>
+                    <span>₺290</span>
+                </div>
+
+                <div class="product-card" data-category="dessert">
+                    <img src="images/lotus-cheesecake.jpg" alt="Lotus Cheesecake">
+                    <h3>Lotus Cheesecake</h3>
+                    <p>Lotus kremasıyla hazırlanan cheesecake.</p>
+                    <span>₺330</span>
+                </div>
+
+            </div>
+
+            <p id="noResults" style="display:none;">
+                Aradığınız ürün bulunamadı.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-logo">
+            <a href="index.html">☕ Mola Coffee</a>
+        </div>
+
+        <p>Bir fincan huzur, bolca mutluluk.</p>
+
+        <div class="social-links">
+            <a href="#" target="_blank">Instagram</a>
+            <a href="#" target="_blank">Facebook</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 Mola Coffee. Tüm hakları saklıdır.
+        </p>
+
+    </footer>
+
+    <button id="backToTop" aria-label="Sayfanın başına dön">
+        ↑
+    </button>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

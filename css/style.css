@@ -1,0 +1,372 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F5EFE6;
+    color: #493329;
+    line-height: 1.6;
+}
+
+header {
+    background: #493329;
+    color: #fff;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #F5EFE6;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: #F5EFE6;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #C9A987;
+}
+
+.hero {
+    min-height: 430px;
+    background: linear-gradient(rgba(40,25,17,.55), rgba(40,25,17,.55)),
+    url("../images/hero-coffee.png") center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #8B6045;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #493329;
+}
+
+section {
+    padding: 55px 7%;
+}
+
+.section-title,
+.page-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title h2,
+.page-heading h1 {
+    font-size: 32px;
+    color: #493329;
+}
+
+.page-heading {
+    padding: 45px 20px 20px;
+}
+
+.page-heading p {
+    color: #8B6045;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card,
+.product-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,.08);
+}
+
+.feature-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    background: #F5EFE6;
+    display: block;
+}
+
+.feature-card div {
+    padding: 20px;
+}
+
+/* Menü */
+.menu-tools {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.menu-tools input,
+.menu-tools select {
+    padding: 12px;
+    border: 1px solid #C9A987;
+    border-radius: 5px;
+    background: white;
+}
+
+.menu-products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+    margin-bottom: 40px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background: #F5EFE6;
+    display: block;
+}
+
+.product-info {
+    padding: 16px;
+}
+
+.product-info h3 {
+    margin-bottom: 8px;
+}
+
+.product-info p {
+    color: #765642;
+}
+
+.price {
+    display: block;
+    color: #8B6045;
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* Hakkımızda */
+.about-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.about-content img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    background: #F5EFE6;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.about-content p {
+    margin-bottom: 18px;
+}
+
+/* Galeri */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 200px;
+    gap: 18px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    background: #F5EFE6;
+    display: block;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* İletişim */
+.contact-section {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 35px;
+}
+
+.contact-info,
+.contact-form {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.contact-info p {
+    margin: 12px 0;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #C9A987;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+/* Footer */
+footer {
+    background: #493329;
+    color: #F5EFE6;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+footer a {
+    color: #C9A987;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+/* Yukarı çık butonu */
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #8B6045;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+/* Galeri büyütme */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 25px;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+}
+
+.lightbox button {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    background: transparent;
+    border: none;
+    font-size: 35px;
+    cursor: pointer;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .menu-products,
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Telefon */
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .menu-products,
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 180px;
+    }
+
+    .gallery-grid img {
+        height: 180px;
+    }
+}
+header .logo,
+header .logo a,
+header a.logo,
+header .logo:link,
+header .logo:visited,
+header .logo:hover,
+header .logo:active {
+    color: #F5EFE6 !important;
+    text-decoration: none !important;
+    text-shadow: none !important;
+}
